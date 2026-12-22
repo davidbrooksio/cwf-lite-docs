@@ -67,7 +67,7 @@ will fail otherwise, by design.
 ## CI
 
 [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on every push/PR
-to `master`: install, lint, format check, test, build. Separately,
+to `main`: install, lint, format check, test, build. Separately,
 [`.github/workflows/astro.yml`](.github/workflows/astro.yml) builds and
-deploys to GitHub Pages on push to `master` — it does not gate merges, so
+deploys to GitHub Pages on push to `main` — it does not gate merges, so
 `ci.yml` is the check that should catch problems first.
